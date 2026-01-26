@@ -14,4 +14,5 @@ import python
 
 from ExceptStmt except
 where not exists(except.getType())
-select except, "Avoid using bare 'except:' clauses. Specify exception types to catch only expected errors."
+select except,
+  "Avoid using bare 'except:' clauses. Specify exception types to catch only expected errors."
